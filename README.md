@@ -3,7 +3,7 @@
 An AI agent that turns heat, smog and rain forecasts into a safe, ready-to-send work plan for
 **construction sites** and **school sports grounds** in India.
 
-**▶ Live app:** (https://shiftkavach.streamlit.app/)  
+**▶ Live app:** https://shiftkavach.streamlit.app/
 **🎬 Demo video (under 3 min):** PASTE_YOUR_VIDEO_LINK_HERE
 
 ## Try it in 30 seconds (no login, no setup)
