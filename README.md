@@ -86,7 +86,7 @@ Never upload that file. On Streamlit Cloud, put the same line in App settings > 
 | `requirements.txt` | Python packages |
 | `PITCH.md` | The five-slide pitch and the demo video script |
 
-## Honest limitations
+## Honest Limitations
 - AQI is *estimated* from model PM2.5 (CAMS via Open-Meteo), not a government monitor.
 - Heat and AQI limits are example rules, not an official standard. A safety officer should review them.
 - The Delhi ban dates come from press reports. Check the official notification for exemptions.
